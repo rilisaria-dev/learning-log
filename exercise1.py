@@ -1,0 +1,6 @@
+name = input("What is your name? ")
+print("Name:", name)
+city = input("What city do you live in? ")
+print("City:", city)
+hobby = input("What is your hobby? ")
+print("Hobby:", hobby)
